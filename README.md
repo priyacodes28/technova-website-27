@@ -25,4 +25,5 @@ Open index.html in your browser
 -style.css
 -script.js
 -README.md
-
+## Live website
+https://technova-website-27.vercel.app/
